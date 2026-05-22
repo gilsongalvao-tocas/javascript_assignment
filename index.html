@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section id="start-container" class="quiz-panel">
+        <div class="code-card" aria-hidden="true">
+          <span>const subject = "Math";</span>
+          <span>button.addEventListener("click", checkAnswer);</span>
+          <span>score += answerIsCorrect ? 1 : 0;</span>
+        </div>
+
+        <p class="eyebrow">DOMination Assignment</p>
+        <h1>Math Quiz</h1>
+        <p class="intro">
+          Test your math knowledge with quick addition, subtraction, and
+          multiplication questions. Pick an answer, get instant feedback, and
+          see your final score.
+        </p>
+        <button id="start-button" class="primary-button">Start Quiz</button>
+      </section>
+
+      <section id="quiz-container" class="quiz-panel hidden">
+        <div class="quiz-topline">
+          <p id="question-count">Question 1 of 5</p>
+          <p id="live-score">Score: 0</p>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+
+        <h1>Math Quiz</h1>
+        <div id="question-container" class="question-text"></div>
+        <div id="options-container" class="options-grid"></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <button id="next-button" class="primary-button hidden">Next Question</button>
+      </section>
+
+      <section id="score-container" class="quiz-panel hidden">
+        <p class="eyebrow">Quiz Complete</p>
+        <h2>Your Score</h2>
+        <p id="score" class="final-score"></p>
+        <p id="score-message" class="score-message"></p>
+        <button id="restart-button" class="primary-button">Restart Quiz</button>
+      </section>
+    </main>
+  </body>
+</html>
